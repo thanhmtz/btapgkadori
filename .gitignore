@@ -1,0 +1,9 @@
+.dart_tool/
+.packages
+.pub/
+build/
+ios/Pods/
+android/.gradle/
+android/app/build/
+*.log
+*.lock
